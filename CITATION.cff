@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it using these metadata.
+type: software
+title: wsud-review
+abstract: >-
+  Work an unauthorized ACH debit claim from both ends: explainable first-party fraud and
+  account-takeover indicators with Regulation E and Nacha return clocks for the RDFI, a
+  proof-of-authorization pack and post-return options for the ODFI, and a linter for Company Entry
+  Descriptions and the indicators floated in Nacha's October 2026 first-party fraud RFI. Engineering
+  checklist, not legal advice.
+authors:
+  - family-names: Akopian
+    given-names: Art
+    affiliation: Banrox Inc.
+    email: opensource@banrox.com
+repository-code: https://github.com/BanroxArt/wsud-review
+license: MIT
+version: 0.1.0
+date-released: 2026-11-21
+keywords:
+  - ach
+  - nacha
+  - first-party-fraud
+  - regulation-e
+  - unauthorized-debit
+  - wsud
+  - payments

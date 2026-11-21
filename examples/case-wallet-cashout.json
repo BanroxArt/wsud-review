@@ -1,0 +1,42 @@
+{
+  "claim": {
+    "id": "CLM-2026-0412",
+    "received": "2026-11-02",
+    "channel": "written",
+    "wsud_signed": "2026-11-02",
+    "reason": "not_authorized",
+    "entry": {
+      "direction": "debit",
+      "company_id": "9876543210",
+      "company_name": "ZEPHYR WALLET",
+      "description": "ADD FUNDS",
+      "sec_code": "WEB",
+      "amount_cents": 480000,
+      "settlement": "2026-10-05",
+      "individual_name": "JORDAN Q SAMPLE",
+      "trace": "091000010000412",
+      "balance_after_cents": -31250
+    }
+  },
+  "account": {
+    "opened": "2026-09-14",
+    "first_deposit": "2026-09-15",
+    "statement_sent": "2026-10-31",
+    "holder_names": ["Jordan Quinn Sample"]
+  },
+  "history": [
+    {"kind": "login", "at": "2026-09-20T18:02:00Z", "device_id": "dev-a1"},
+    {"kind": "login", "at": "2026-09-27T09:41:00Z", "device_id": "dev-a1"},
+    {"kind": "login", "at": "2026-09-30T21:15:00Z", "device_id": "dev-a1"},
+    {"kind": "link", "at": "2026-10-01T21:17:00Z", "via": "open_banking", "party": "aggregator-one", "device_id": "dev-a1"},
+    {"kind": "validation", "at": "2026-10-01T21:18:00Z", "method": "open_banking", "party": "aggregator-one"},
+    {"kind": "ach", "direction": "debit", "company_id": "9876543210", "company_name": "ZEPHYR WALLET", "description": "ADD FUNDS", "sec_code": "WEB", "amount_cents": 2500, "settlement": "2026-10-02", "trace": "091000010000377"},
+    {"kind": "ach", "direction": "debit", "company_id": "9876543210", "company_name": "ZEPHYR WALLET", "description": "ADD FUNDS", "sec_code": "WEB", "amount_cents": 480000, "settlement": "2026-10-05", "trace": "091000010000412", "disputed": true},
+    {"kind": "ach", "direction": "credit", "company_id": "9876543210", "company_name": "ZEPHYR WALLET", "description": "CASHOUT", "sec_code": "PPD", "amount_cents": 465000, "settlement": "2026-10-07", "trace": "091000010000430"},
+    {"kind": "login", "at": "2026-10-08T12:00:00Z", "device_id": "dev-a1"},
+    {"kind": "login", "at": "2026-10-15T12:00:00Z", "device_id": "dev-a1"},
+    {"kind": "login", "at": "2026-10-22T12:00:00Z", "device_id": "dev-a1"},
+    {"kind": "claim", "at": "2026-09-25T15:00:00Z", "channel": "card_dispute", "outcome": "paid"},
+    {"kind": "claim", "at": "2026-10-12T15:00:00Z", "channel": "card_dispute", "outcome": "open"}
+  ]
+}

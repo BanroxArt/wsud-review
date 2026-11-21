@@ -1,0 +1,25 @@
+{
+  "authorization": {
+    "originator": "Zephyr Wallet Inc.",
+    "company_id": "9876543210",
+    "sec_code": "WEB",
+    "type": "standing",
+    "authorized_at": "2026-10-01T21:17:31Z",
+    "receiver_name": "Jordan Q Sample",
+    "account_last4": "6789",
+    "provisioning": "open_banking",
+    "terms": {"amount_max_cents": 500000, "frequency": "on demand"},
+    "evidence": {
+      "ip": "203.0.113.24",
+      "session_id": "sess-7f3a",
+      "device_id": "dev-a1",
+      "consent_text_sha256": "3b1f0c2d9e8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f0a9b8c7d6e5f4a3b2c"
+    },
+    "account_validation": {"method": "open_banking", "result": "pass", "at": "2026-10-01T21:18:02Z", "name_match": "match"}
+  },
+  "entry": {"settlement": "2026-10-05", "amount_cents": 480000, "trace": "091000010000412", "return_code": "R10", "individual_name": "JORDAN Q SAMPLE"},
+  "payments": [
+    {"settlement": "2026-10-02", "amount_cents": 2500, "trace": "091000010000377"},
+    {"settlement": "2026-10-05", "amount_cents": 480000, "trace": "091000010000412", "return_code": "R10"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "claim": {
+    "id": "CLM-2026-0388",
+    "received": "2026-11-30",
+    "channel": "written",
+    "wsud_signed": "2026-11-30",
+    "reason": "not_authorized",
+    "entry": {
+      "direction": "debit",
+      "company_id": "5550001111",
+      "company_name": "NORTHWIND GYM",
+      "description": "MEMBERSHIP",
+      "sec_code": "PPD",
+      "amount_cents": 8900,
+      "settlement": "2026-10-02",
+      "individual_name": "TAYLOR EXAMPLE",
+      "trace": "091000010000388"
+    }
+  },
+  "account": {"opened": "2021-06-01", "holder_names": ["Taylor Example"], "statement_sent": "2026-10-31"},
+  "history": [
+    {"kind": "ach", "direction": "debit", "company_id": "5550001111", "company_name": "NORTHWIND GYM", "description": "MEMBERSHIP", "sec_code": "PPD", "amount_cents": 8900, "settlement": "2026-08-03", "trace": "091000010000200"},
+    {"kind": "ach", "direction": "debit", "company_id": "5550001111", "company_name": "NORTHWIND GYM", "description": "MEMBERSHIP", "sec_code": "PPD", "amount_cents": 8900, "settlement": "2026-09-01", "trace": "091000010000300"}
+  ]
+}

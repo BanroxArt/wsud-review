@@ -1,0 +1,29 @@
+# wsud-review
+
+> Work an unauthorized ACH debit claim from both ends. For the RDFI: explainable first-party fraud and account-takeover indicators from its own records, plus Regulation E and Nacha return clocks side by side. For the ODFI or Originator: a hashed proof-of-authorization pack and what can and cannot be done after an R10 or R11. A linter for Company Entry Descriptions and the indicators floated in Nacha's October 2026 RFI, labelled as proposals. Never decides a claim. Engineering checklist, not legal advice.
+
+Built for Nacha's Request for Information on first-party fraud (October 8, 2026, responses due December 11, 2026): consumers who falsely claim an authorized debit was unauthorized, R10 returns on a Written Statement of Unauthorized Debit, and a proposal to let "prompt" recredit wait until the Regulation E provisional credit date. Standard library only; no network calls. Tested on synthetic data only.
+
+Built and maintained by Art Akopian, CEO of Banrox (https://banrox.com).
+
+## Docs
+
+- [README.md](https://github.com/BanroxArt/wsud-review/blob/main/README.md): Case format, worked example, clocks, pack, linter, limits.
+- [docs/indicators.md](https://github.com/BanroxArt/wsud-review/blob/main/docs/indicators.md): Every indicator code, trigger and source.
+- [docs/rfi-questions.md](https://github.com/BanroxArt/wsud-review/blob/main/docs/rfi-questions.md): RFI survey questions the output can inform.
+- [docs/sources.md](https://github.com/BanroxArt/wsud-review/blob/main/docs/sources.md): Primary sources.
+- [SKILL.md](https://github.com/BanroxArt/wsud-review/blob/main/SKILL.md): Agent skill for working a claim.
+
+## Source
+
+- [indicators.py](https://github.com/BanroxArt/wsud-review/blob/main/src/wsudreview/indicators.py): Indicators, review level, questions.
+- [timing.py](https://github.com/BanroxArt/wsud-review/blob/main/src/wsudreview/timing.py): Regulation E windows, Nacha return deadlines, review budget.
+- [poa.py](https://github.com/BanroxArt/wsud-review/blob/main/src/wsudreview/poa.py): Proof-of-authorization pack and gaps.
+- [after_return.py](https://github.com/BanroxArt/wsud-review/blob/main/src/wsudreview/after_return.py): Options after R10 and R11.
+- [lint.py](https://github.com/BanroxArt/wsud-review/blob/main/src/wsudreview/lint.py): Description rules and proposal checks.
+- [ach.py](https://github.com/BanroxArt/wsud-review/blob/main/src/wsudreview/ach.py): Batch header and entry detail reader.
+
+## Optional
+
+- [examples/](https://github.com/BanroxArt/wsud-review/tree/main/examples): Synthetic cases (wallet cash-out, account takeover, day-59 claim), a POA input and a Nacha-format file.
+- [CHANGELOG](https://github.com/BanroxArt/wsud-review/blob/main/CHANGELOG.md): Notable changes.

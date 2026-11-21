@@ -1,0 +1,31 @@
+{
+  "claim": {
+    "id": "CLM-2026-0419",
+    "received": "2026-10-09",
+    "channel": "oral",
+    "reason": "unknown_originator",
+    "entry": {
+      "direction": "debit",
+      "company_id": "1234509876",
+      "company_name": "QUILLFEATHER LOANS",
+      "description": "PAYMENT",
+      "sec_code": "WEB",
+      "amount_cents": 125000,
+      "settlement": "2026-10-07",
+      "individual_name": "R ALEXANDER",
+      "trace": "091000010000501",
+      "balance_after_cents": 812000
+    }
+  },
+  "account": {
+    "opened": "2019-03-04",
+    "holder_names": ["Casey Example"],
+    "known_devices": ["dev-c1"]
+  },
+  "history": [
+    {"kind": "login", "at": "2026-09-30T08:00:00Z", "device_id": "dev-c1"},
+    {"kind": "profile_change", "at": "2026-10-03T02:14:00Z", "field": "email", "device_id": "dev-x9"},
+    {"kind": "profile_change", "at": "2026-10-03T02:16:00Z", "field": "password", "device_id": "dev-x9"},
+    {"kind": "link", "at": "2026-10-03T02:20:00Z", "via": "screen_scrape", "party": "aggregator-two", "device_id": "dev-x9"}
+  ]
+}
